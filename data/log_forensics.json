@@ -1,83 +1,112 @@
 {
   "first_log_timestamp": "2026-11-06T21:10:24",
-  "last_log_timestamp": "2026-11-19T19:53:47",
-  "total_log_lines": 17080,
-  "total_checks": 5632,
-  "successful_parses": 5565,
-  "zero_listing_errors": 40,
-  "timeout_warnings": 40,
-  "relists_suppressed_in_log": 0,
-  "total_alerts_sent": 225,
-  "hydration_success_rate_pct": 98.81,
+  "last_log_timestamp": "2026-12-13T15:30:14",
+  "total_log_lines": 20665,
+  "total_checks": 6787,
+  "successful_parses": 6699,
+  "zero_listing_errors": 66,
+  "timeout_warnings": 67,
+  "relists_suppressed_in_log": 160,
+  "total_alerts_sent": 120,
+  "hydration_success_rate_pct": 98.7,
   "checks_by_day": {
-    "2026-11-06": 8,
-    "2026-11-07": 188,
-    "2026-11-08": 288,
-    "2026-11-09": 288,
-    "2026-11-10": 288,
-    "2026-11-11": 288,
-    "2026-11-12": 350,
-    "2026-11-13": 576,
-    "2026-11-14": 576,
-    "2026-11-15": 576,
-    "2026-11-16": 576,
-    "2026-11-17": 576,
-    "2026-11-18": 576,
-    "2026-11-19": 478
+    "2026-11-19": 30,
+    "2026-11-20": 288,
+    "2026-11-21": 288,
+    "2026-11-22": 227,
+    "2026-11-23": 288,
+    "2026-11-24": 288,
+    "2026-11-25": 289,
+    "2026-11-26": 288,
+    "2026-11-27": 289,
+    "2026-11-28": 289,
+    "2026-11-29": 288,
+    "2026-11-30": 288,
+    "2026-12-01": 288,
+    "2026-12-02": 288,
+    "2026-12-03": 288,
+    "2026-12-04": 288,
+    "2026-12-05": 288,
+    "2026-12-06": 288,
+    "2026-12-07": 288,
+    "2026-12-08": 289,
+    "2026-12-09": 291,
+    "2026-12-10": 288,
+    "2026-12-11": 288,
+    "2026-12-12": 288,
+    "2026-12-13": 187
   },
   "alerts_by_day": {
-    "2026-11-07": 42,
-    "2026-11-08": 16,
-    "2026-11-09": 18,
-    "2026-11-10": 27,
-    "2026-11-11": 21,
-    "2026-11-12": 12,
-    "2026-11-13": 15,
-    "2026-11-14": 13,
-    "2026-11-15": 11,
-    "2026-11-16": 11,
-    "2026-11-17": 18,
-    "2026-11-18": 12,
-    "2026-11-19": 9
+    "2026-11-20": 6,
+    "2026-11-21": 6,
+    "2026-11-22": 2,
+    "2026-11-23": 2,
+    "2026-11-24": 4,
+    "2026-11-25": 8,
+    "2026-11-26": 3,
+    "2026-11-27": 3,
+    "2026-11-28": 7,
+    "2026-11-29": 2,
+    "2026-11-30": 5,
+    "2026-12-01": 2,
+    "2026-12-02": 6,
+    "2026-12-03": 9,
+    "2026-12-04": 7,
+    "2026-12-05": 5,
+    "2026-12-06": 1,
+    "2026-12-07": 2,
+    "2026-12-08": 7,
+    "2026-12-09": 2,
+    "2026-12-10": 5,
+    "2026-12-11": 12,
+    "2026-12-12": 9,
+    "2026-12-13": 5
   },
   "alerts_by_hour": {
-    "00": 4,
-    "01": 32,
+    "00": 3,
+    "01": 1,
     "02": 1,
-    "03": 3,
-    "04": 0,
+    "03": 2,
+    "04": 1,
     "05": 0,
     "06": 1,
-    "07": 8,
-    "08": 2,
-    "09": 2,
-    "10": 8,
-    "11": 8,
-    "12": 34,
-    "13": 37,
-    "14": 5,
-    "15": 22,
-    "16": 10,
-    "17": 18,
-    "18": 3,
-    "19": 15,
-    "20": 3,
-    "21": 2,
-    "22": 4,
-    "23": 3
+    "07": 2,
+    "08": 1,
+    "09": 3,
+    "10": 7,
+    "11": 9,
+    "12": 6,
+    "13": 17,
+    "14": 7,
+    "15": 12,
+    "16": 9,
+    "17": 6,
+    "18": 6,
+    "19": 6,
+    "20": 5,
+    "21": 5,
+    "22": 5,
+    "23": 5
   },
   "errors_by_day": {
-    "2026-11-08": 1,
-    "2026-11-09": 1,
-    "2026-11-10": 4,
-    "2026-11-11": 1,
-    "2026-11-12": 1,
-    "2026-11-13": 1,
-    "2026-11-14": 9,
-    "2026-11-15": 3,
-    "2026-11-16": 12,
-    "2026-11-17": 4,
-    "2026-11-19": 3
+    "2026-11-21": 1,
+    "2026-11-23": 1,
+    "2026-11-25": 1,
+    "2026-11-28": 2,
+    "2026-11-29": 6,
+    "2026-11-30": 2,
+    "2026-12-01": 2,
+    "2026-12-03": 1,
+    "2026-12-04": 4,
+    "2026-12-05": 9,
+    "2026-12-06": 1,
+    "2026-12-07": 10,
+    "2026-12-08": 1,
+    "2026-12-09": 6,
+    "2026-12-10": 6,
+    "2026-12-11": 1,
+    "2026-12-12": 7,
+    "2026-12-13": 5
   },
   "alert_timestamps": {
     "4464913568": "2026-11-07T01:55:06",
@@ -274,608 +303,728 @@
     "4498554818": "2026-11-19T13:37:34",
     "4498617392": "2026-11-19T13:38:50",
     "4498617395": "2026-11-19T13:38:52",
-    "4498617398": "2026-11-19T13:38:54"
+    "4498617398": "2026-11-19T13:38:54",
+    "4499968275": "2026-11-20T02:40:11",
+    "4501602390": "2026-11-20T11:00:11",
+    "4502766606": "2026-11-20T13:15:12",
+    "4502814381": "2026-11-20T13:25:12",
+    "4502882457": "2026-11-20T14:25:11",
+    "4503023760": "2026-11-20T18:15:13",
+    "4505223408": "2026-11-21T10:25:12",
+    "4505454741": "2026-11-21T12:10:10",
+    "4448132697": "2026-11-21T15:20:11",
+    "4448137920": "2026-11-21T15:20:14",
+    "4506515058": "2026-11-21T15:20:17",
+    "4506519627": "2026-11-21T15:35:11",
+    "4508971698": "2026-11-22T13:30:11",
+    "4509483273": "2026-11-22T20:20:10",
+    "4511634687": "2026-11-23T16:00:11",
+    "4513068078": "2026-11-23T23:40:10",
+    "4517352432": "2026-11-24T15:00:12",
+    "4517537007": "2026-11-24T18:25:14",
+    "3736243306": "2026-11-24T20:40:11",
+    "4030168831": "2026-11-24T22:05:11",
+    "4518846633": "2026-11-25T06:05:10",
+    "4519474908": "2026-11-25T11:35:12",
+    "4519475040": "2026-11-25T11:35:17",
+    "4519475349": "2026-11-25T11:35:20",
+    "4439259195": "2026-11-25T12:00:14",
+    "4373831766": "2026-11-25T12:50:11",
+    "4521723405": "2026-11-25T13:55:10",
+    "4522165230": "2026-11-25T14:45:12",
+    "3934878520": "2026-11-26T11:30:11",
+    "4526457849": "2026-11-26T20:25:10",
+    "4527100638": "2026-11-26T22:20:10",
+    "4529957094": "2026-11-27T13:05:11",
+    "4530183663": "2026-11-27T13:20:12",
+    "4531506984": "2026-11-27T23:00:11",
+    "4533460377": "2026-11-28T10:00:12",
+    "4533460929": "2026-11-28T10:05:11",
+    "4533461493": "2026-11-28T10:05:14",
+    "4533462549": "2026-11-28T10:10:10",
+    "4535497206": "2026-11-28T17:15:12",
+    "4535498301": "2026-11-28T17:15:15",
+    "4535540727": "2026-11-28T19:00:10",
+    "4540166712": "2026-11-29T13:55:10",
+    "4540499511": "2026-11-29T21:00:14",
+    "4275369936": "2026-11-30T11:00:11",
+    "4544254833": "2026-11-30T12:45:11",
+    "4545951081": "2026-11-30T21:05:10",
+    "4545953247": "2026-11-30T21:10:10",
+    "4546610544": "2026-11-30T23:20:12",
+    "4345658781": "2026-12-01T11:30:13",
+    "4551475440": "2026-12-01T15:10:11",
+    "4557080142": "2026-12-02T16:45:15",
+    "4557082497": "2026-12-02T16:50:12",
+    "4557103473": "2026-12-02T17:45:14",
+    "4557171960": "2026-12-02T19:20:12",
+    "4557172794": "2026-12-02T19:50:11",
+    "3943517839": "2026-12-02T22:00:11",
+    "4560196287": "2026-12-03T09:45:11",
+    "4561786605": "2026-12-03T13:00:12",
+    "4319892984": "2026-12-03T13:45:11",
+    "4562299449": "2026-12-03T16:00:13",
+    "4562303901": "2026-12-03T16:10:12",
+    "4562336235": "2026-12-03T16:40:12",
+    "4562480934": "2026-12-03T19:30:15",
+    "4562499498": "2026-12-03T20:35:11",
+    "4562537559": "2026-12-03T22:35:11",
+    "4563175191": "2026-12-04T00:15:11",
+    "4565736780": "2026-12-04T15:45:13",
+    "4565736846": "2026-12-04T15:45:16",
+    "4565810646": "2026-12-04T17:15:11",
+    "4565917605": "2026-12-04T19:35:11",
+    "4566817260": "2026-12-04T21:40:11",
+    "4567672308": "2026-12-04T23:55:12",
+    "4569008490": "2026-12-05T04:15:11",
+    "4452027934": "2026-12-05T07:55:11",
+    "4410498801": "2026-12-05T08:10:11",
+    "4571260860": "2026-12-05T12:30:11",
+    "4571532042": "2026-12-05T15:40:15",
+    "4576091031": "2026-12-06T13:55:11",
+    "3823295594": "2026-12-07T14:05:12",
+    "4582064445": "2026-12-07T16:30:11",
+    "4585553049": "2026-12-08T11:40:12",
+    "4586927178": "2026-12-08T13:05:13",
+    "4586939661": "2026-12-08T13:10:11",
+    "4276919139": "2026-12-08T14:05:12",
+    "4587421896": "2026-12-08T14:15:13",
+    "4587525297": "2026-12-08T16:50:11",
+    "4587675695": "2026-12-08T23:55:11",
+    "4592381198": "2026-12-09T16:05:13",
+    "4592473117": "2026-12-09T18:55:11",
+    "4593174166": "2026-12-10T03:50:15",
+    "4596124576": "2026-12-10T12:25:14",
+    "4596715555": "2026-12-10T13:50:11",
+    "4596732760": "2026-12-10T13:55:12",
+    "4597226974": "2026-12-10T22:55:13",
+    "4599173815": "2026-12-11T07:40:11",
+    "4599212407": "2026-12-11T09:10:12",
+    "4600790203": "2026-12-11T13:20:12",
+    "4600995523": "2026-12-11T14:00:11",
+    "4601002834": "2026-12-11T14:00:14",
+    "4601375665": "2026-12-11T17:40:12",
+    "4601376382": "2026-12-11T17:45:12",
+    "833356610": "2026-12-11T18:10:11",
+    "4380293805": "2026-12-11T18:10:15",
+    "4601395699": "2026-12-11T18:25:11",
+    "4601410357": "2026-12-11T19:05:12",
+    "4601430856": "2026-12-11T20:00:12",
+    "4601499535": "2026-12-12T00:05:13",
+    "4601503708": "2026-12-12T00:30:12",
+    "4602334165": "2026-12-12T03:25:11",
+    "4603302859": "2026-12-12T09:05:13",
+    "4605002734": "2026-12-12T13:35:11",
+    "4605035521": "2026-12-12T13:40:11",
+    "4605234952": "2026-12-12T15:35:19",
+    "4605235468": "2026-12-12T15:35:24",
+    "4605496210": "2026-12-12T21:55:11",
+    "4605548089": "2026-12-13T01:05:11",
+    "4607372188": "2026-12-13T10:05:11",
+    "4607373535": "2026-12-13T10:10:11",
+    "4607397508": "2026-12-13T11:05:12",
+    "4609310437": "2026-12-13T15:30:14"
   },
   "recent_alerts": [
     {
-      "timestamp": "2026-11-12T09:58:52",
-      "item_id": "3872569822",
-      "title": "Kublai Khan (4) - Nomad",
-      "total_price": "$91.78"
+      "timestamp": "2026-11-25T06:05:10",
+      "item_id": "4518846633",
+      "title": "Killswitch Engage - The End Of Heartache",
+      "total_price": "$142.00"
     },
     {
-      "timestamp": "2026-11-12T11:53:53",
-      "item_id": "4480439516",
-      "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
-      "total_price": "$132.00"
+      "timestamp": "2026-11-25T11:35:12",
+      "item_id": "4519474908",
+      "title": "Every Time I Die - Ex Lives",
+      "total_price": "$48.50"
     },
     {
-      "timestamp": "2026-11-12T13:33:53",
-      "item_id": "4480514249",
-      "title": "I Prevail - Violent Nature",
-      "total_price": "$29.90"
+      "timestamp": "2026-11-25T11:35:17",
+      "item_id": "4519475040",
+      "title": "Every Time I Die - New Junk Aesthetic",
+      "total_price": "$48.50"
     },
     {
-      "timestamp": "2026-11-12T13:33:55",
-      "item_id": "4480503170",
+      "timestamp": "2026-11-25T11:35:20",
+      "item_id": "4519475349",
+      "title": "Every Time I Die - Hot Damn!",
+      "total_price": "$61.50"
+    },
+    {
+      "timestamp": "2026-11-25T12:00:14",
+      "item_id": "4439259195",
+      "title": "Saosin - Saosin",
+      "total_price": "$60.50"
+    },
+    {
+      "timestamp": "2026-11-25T12:50:11",
+      "item_id": "4373831766",
+      "title": "Silent Planet - Iridescent",
+      "total_price": "$97.00"
+    },
+    {
+      "timestamp": "2026-11-25T13:55:10",
+      "item_id": "4521723405",
       "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$44.49"
+      "total_price": "$47.29"
     },
     {
-      "timestamp": "2026-11-12T13:33:59",
-      "item_id": "4480503173",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$44.49"
-    },
-    {
-      "timestamp": "2026-11-12T13:43:52",
-      "item_id": "4480606112",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-12T13:43:55",
-      "item_id": "4480606115",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-12T13:43:57",
-      "item_id": "4480679408",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-12T13:43:59",
-      "item_id": "4480679411",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-12T13:44:01",
-      "item_id": "4480679414",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-12T19:28:50",
-      "item_id": "4481531468",
-      "title": "A Day To Remember - You're Welcome",
-      "total_price": "$31.47"
-    },
-    {
-      "timestamp": "2026-11-13T07:22:33",
-      "item_id": "4482029858",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$42.64"
-    },
-    {
-      "timestamp": "2026-11-13T07:22:35",
-      "item_id": "4482029861",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$42.64"
-    },
-    {
-      "timestamp": "2026-11-13T07:22:37",
-      "item_id": "4482040934",
-      "title": "I Prevail - Violent Nature",
-      "total_price": "$29.90"
-    },
-    {
-      "timestamp": "2026-11-13T07:27:32",
-      "item_id": "4482141785",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-13T07:27:35",
-      "item_id": "4482141788",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-13T07:27:37",
-      "item_id": "4482215069",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-13T07:27:40",
-      "item_id": "4482215072",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-13T07:27:43",
-      "item_id": "4482215075",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-13T09:02:39",
-      "item_id": "4482327815",
-      "title": "Circa Survive - On Letting Go",
-      "total_price": "$54.95"
-    },
-    {
-      "timestamp": "2026-11-13T10:32:33",
-      "item_id": "4482973118",
-      "title": "Veil of Maya - Eclipse",
-      "total_price": "$137.99"
-    },
-    {
-      "timestamp": "2026-11-13T15:08:50",
-      "item_id": "4483171412",
-      "title": "Coheed And Cambria - The Afterman: Descension",
-      "total_price": "$282.50"
-    },
-    {
-      "timestamp": "2026-11-13T17:22:33",
-      "item_id": "1558470322",
-      "title": "Thrice - Beggars",
-      "total_price": "$54.99"
-    },
-    {
-      "timestamp": "2026-11-13T20:42:32",
-      "item_id": "4483360739",
-      "title": "Circa Survive - On Letting Go",
-      "total_price": "$86.94"
-    },
-    {
-      "timestamp": "2026-11-13T20:47:32",
-      "item_id": "4483362674",
-      "title": "A Day To Remember - Homesick",
-      "total_price": "$99.99"
-    },
-    {
-      "timestamp": "2026-11-13T23:53:50",
-      "item_id": "3906788398",
-      "title": "Emery - The Weak\u2019s End",
-      "total_price": "$139.99"
-    },
-    {
-      "timestamp": "2026-11-14T10:57:32",
-      "item_id": "4485059567",
-      "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
-      "total_price": "$150.99"
-    },
-    {
-      "timestamp": "2026-11-14T11:37:32",
-      "item_id": "4485076160",
-      "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
-      "total_price": "$203.00"
-    },
-    {
-      "timestamp": "2026-11-14T12:28:50",
-      "item_id": "4485101234",
-      "title": "Bring Me The Horizon - Suicide Season",
-      "total_price": "$500.00"
-    },
-    {
-      "timestamp": "2026-11-14T12:28:53",
-      "item_id": "4485101663",
-      "title": "Bring Me The Horizon - There Is A Hell Believe Me I've Seen It. There Is A Heaven Let's Keep It A Secret.",
-      "total_price": "$500.00"
-    },
-    {
-      "timestamp": "2026-11-14T13:08:54",
-      "item_id": "4485121604",
-      "title": "A Day To Remember - Common Courtesy",
-      "total_price": "$44.99"
-    },
-    {
-      "timestamp": "2026-11-14T15:28:51",
-      "item_id": "4485224564",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$42.64"
-    },
-    {
-      "timestamp": "2026-11-14T15:28:53",
-      "item_id": "4485224567",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$42.64"
-    },
-    {
-      "timestamp": "2026-11-14T15:33:57",
-      "item_id": "4485324407",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-14T15:34:00",
-      "item_id": "4485324410",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-14T15:37:32",
-      "item_id": "4485412616",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-14T15:38:51",
-      "item_id": "4485412613",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-14T15:38:53",
-      "item_id": "4485412619",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-14T19:17:33",
-      "item_id": "4485553277",
-      "title": "Electric Callboy - Tanzneid",
-      "total_price": "$82.00"
-    },
-    {
-      "timestamp": "2026-11-15T10:02:33",
-      "item_id": "4116817188",
-      "title": "Taylor Swift - Lover",
-      "total_price": "$37.49"
-    },
-    {
-      "timestamp": "2026-11-15T12:27:33",
-      "item_id": "4384702056",
-      "title": "Erra (2) - Cure",
-      "total_price": "$32.49"
-    },
-    {
-      "timestamp": "2026-11-15T17:02:32",
-      "item_id": "4488028280",
-      "title": "The Used",
-      "total_price": "$49.00"
-    },
-    {
-      "timestamp": "2026-11-15T17:13:51",
-      "item_id": "4488249416",
-      "title": "I Prevail - Violent Nature",
-      "total_price": "$29.90"
-    },
-    {
-      "timestamp": "2026-11-15T17:13:54",
-      "item_id": "4488238424",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$44.49"
-    },
-    {
-      "timestamp": "2026-11-15T17:13:56",
-      "item_id": "4488238427",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$44.49"
-    },
-    {
-      "timestamp": "2026-11-15T17:22:33",
-      "item_id": "4488339212",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-15T17:22:37",
-      "item_id": "4488339215",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-15T17:22:39",
-      "item_id": "4488396683",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-15T17:22:42",
-      "item_id": "4488396686",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-15T17:22:44",
-      "item_id": "4488396689",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-16T10:33:50",
-      "item_id": "4401791286",
-      "title": "Landmvrks - Fantasy",
-      "total_price": "$70.00"
-    },
-    {
-      "timestamp": "2026-11-16T12:03:51",
-      "item_id": "4489569608",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$44.49"
-    },
-    {
-      "timestamp": "2026-11-16T12:07:32",
-      "item_id": "4489569611",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$44.49"
-    },
-    {
-      "timestamp": "2026-11-16T12:12:33",
-      "item_id": "4489671548",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-16T12:13:50",
-      "item_id": "4489671545",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-16T12:17:32",
-      "item_id": "4489738529",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-16T12:17:35",
-      "item_id": "4489738532",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-16T12:17:38",
-      "item_id": "4489738535",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-16T14:57:32",
-      "item_id": "4489879550",
-      "title": "Bring Me The Horizon - There Is A Hell Believe Me I've Seen It. There Is A Heaven Let's Keep It A Secret.",
-      "total_price": "$96.00"
-    },
-    {
-      "timestamp": "2026-11-16T16:22:33",
-      "item_id": "4319888766",
+      "timestamp": "2026-11-25T14:45:12",
+      "item_id": "4522165230",
       "title": "Taylor Swift - Folklore",
-      "total_price": "$38.90"
+      "total_price": "$39.90"
     },
     {
-      "timestamp": "2026-11-16T16:38:50",
-      "item_id": "4489942280",
-      "title": "Underoath - The Changing Of Times",
-      "total_price": "$100.00"
+      "timestamp": "2026-11-26T11:30:11",
+      "item_id": "3934878520",
+      "title": "Landmvrks - Lost In The Waves - The Complete Edition",
+      "total_price": "$46.99"
     },
     {
-      "timestamp": "2026-11-17T02:47:33",
-      "item_id": "4490722037",
-      "title": "Glassjaw - Everything You Ever Wanted To Know About Silence",
-      "total_price": "$106.00"
+      "timestamp": "2026-11-26T20:25:10",
+      "item_id": "4526457849",
+      "title": "Bring Me The Horizon - There Is A Hell Believe Me I've Seen It. There Is A Heaven Let's Keep It A Secret.",
+      "total_price": "$146.00"
     },
     {
-      "timestamp": "2026-11-17T03:22:32",
-      "item_id": "4491243305",
-      "title": "I Prevail - Violent Nature",
-      "total_price": "$37.80"
+      "timestamp": "2026-11-26T22:20:10",
+      "item_id": "4527100638",
+      "title": "Every Time I Die - New Junk Aesthetic",
+      "total_price": "$64.99"
     },
     {
-      "timestamp": "2026-11-17T03:27:32",
-      "item_id": "4491301943",
-      "title": "A Day To Remember - Common Courtesy",
+      "timestamp": "2026-11-27T13:05:11",
+      "item_id": "4529957094",
+      "title": "Taylor Swift - Folklore",
+      "total_price": "$28.00"
+    },
+    {
+      "timestamp": "2026-11-27T13:20:12",
+      "item_id": "4530183663",
+      "title": "Taylor Swift - Lover",
+      "total_price": "$30.00"
+    },
+    {
+      "timestamp": "2026-11-27T23:00:11",
+      "item_id": "4531506984",
+      "title": "Thornhill - The Dark Pool",
+      "total_price": "$97.00"
+    },
+    {
+      "timestamp": "2026-11-28T10:00:12",
+      "item_id": "4533460377",
+      "title": "Taking Back Sunday - Where You Want To Be",
+      "total_price": "$42.81"
+    },
+    {
+      "timestamp": "2026-11-28T10:05:11",
+      "item_id": "4533460929",
+      "title": "Senses Fail - Let It Enfold You",
+      "total_price": "$47.65"
+    },
+    {
+      "timestamp": "2026-11-28T10:05:14",
+      "item_id": "4533461493",
+      "title": "Taylor Swift - Lover",
+      "total_price": "$23.78"
+    },
+    {
+      "timestamp": "2026-11-28T10:10:10",
+      "item_id": "4533462549",
+      "title": "Silent Planet - Iridescent",
+      "total_price": "$32.46"
+    },
+    {
+      "timestamp": "2026-11-28T17:15:12",
+      "item_id": "4535497206",
+      "title": "Senses Fail - From The Depths Of Dreams",
+      "total_price": "$292.00"
+    },
+    {
+      "timestamp": "2026-11-28T17:15:15",
+      "item_id": "4535498301",
+      "title": "Sleep Theory - Afterglow",
+      "total_price": "$53.00"
+    },
+    {
+      "timestamp": "2026-11-28T19:00:10",
+      "item_id": "4535540727",
+      "title": "Rings Of Saturn - Gidim",
+      "total_price": "$36.00"
+    },
+    {
+      "timestamp": "2026-11-29T13:55:10",
+      "item_id": "4540166712",
+      "title": "The Used - The Used",
+      "total_price": "$67.49"
+    },
+    {
+      "timestamp": "2026-11-29T21:00:14",
+      "item_id": "4540499511",
+      "title": "Boundaries (3) - Death Is Little More",
+      "total_price": "$35.99"
+    },
+    {
+      "timestamp": "2026-11-30T11:00:11",
+      "item_id": "4275369936",
+      "title": "Emery - The Weak's End",
       "total_price": "$66.50"
     },
     {
-      "timestamp": "2026-11-17T11:03:52",
-      "item_id": "4492164425",
-      "title": "I Prevail - Violent Nature",
-      "total_price": "$37.79"
+      "timestamp": "2026-11-30T12:45:11",
+      "item_id": "4544254833",
+      "title": "Taylor Swift - Folklore",
+      "total_price": "$78.79"
     },
     {
-      "timestamp": "2026-11-17T11:23:52",
-      "item_id": "4492241375",
-      "title": "Killswitch Engage - As Daylight Dies",
-      "total_price": "$200.00"
+      "timestamp": "2026-11-30T21:05:10",
+      "item_id": "4545951081",
+      "title": "The Used - In Love And Death",
+      "total_price": "$76.50"
     },
     {
-      "timestamp": "2026-11-17T12:42:32",
-      "item_id": "4492300004",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$44.49"
+      "timestamp": "2026-11-30T21:10:10",
+      "item_id": "4545953247",
+      "title": "Taylor Swift - Lover",
+      "total_price": "$36.00"
     },
     {
-      "timestamp": "2026-11-17T12:42:34",
-      "item_id": "4492300007",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$44.49"
+      "timestamp": "2026-11-30T23:20:12",
+      "item_id": "4546610544",
+      "title": "Fit For A King - Dark Skies",
+      "total_price": "$54.95"
     },
     {
-      "timestamp": "2026-11-17T12:47:31",
-      "item_id": "4492399598",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
+      "timestamp": "2026-12-01T11:30:13",
+      "item_id": "4345658781",
+      "title": "Bring Me The Horizon - There Is A Hell Believe Me I've Seen It. There Is A Heaven Let's Keep It A Secret.",
+      "total_price": "$65.50"
     },
     {
-      "timestamp": "2026-11-17T12:47:33",
-      "item_id": "4492483196",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-17T12:48:50",
-      "item_id": "4492399595",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-17T12:48:52",
-      "item_id": "4492483193",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-17T12:48:54",
-      "item_id": "4492483199",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-17T14:37:31",
-      "item_id": "3929846740",
-      "title": "Minus The Bear - Farewell",
-      "total_price": "$67.00"
-    },
-    {
-      "timestamp": "2026-11-17T15:32:38",
-      "item_id": "4492583531",
+      "timestamp": "2026-12-01T15:10:11",
+      "item_id": "4551475440",
       "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
-      "total_price": "$166.50"
+      "total_price": "$130.00"
     },
     {
-      "timestamp": "2026-11-17T16:03:52",
-      "item_id": "4492606511",
+      "timestamp": "2026-12-02T16:45:15",
+      "item_id": "4557080142",
+      "title": "Coheed And Cambria - Vaxis \u2013 Act I: The Unheavenly Creatures",
+      "total_price": "$116.00"
+    },
+    {
+      "timestamp": "2026-12-02T16:50:12",
+      "item_id": "4557082497",
+      "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
+      "total_price": "$160.97"
+    },
+    {
+      "timestamp": "2026-12-02T17:45:14",
+      "item_id": "4557103473",
+      "title": "Kublai Khan (4) - Nomad",
+      "total_price": "$58.99"
+    },
+    {
+      "timestamp": "2026-12-02T19:20:12",
+      "item_id": "4557171960",
+      "title": "Currents (3) - The Death We Seek",
+      "total_price": "$130.00"
+    },
+    {
+      "timestamp": "2026-12-02T19:50:11",
+      "item_id": "4557172794",
+      "title": "Taylor Swift - Folklore",
+      "total_price": "$32.00"
+    },
+    {
+      "timestamp": "2026-12-02T22:00:11",
+      "item_id": "3943517839",
+      "title": "Taylor Swift - Lover",
+      "total_price": "$24.00"
+    },
+    {
+      "timestamp": "2026-12-03T09:45:11",
+      "item_id": "4560196287",
+      "title": "Taking Back Sunday - Tell All Your Friends",
+      "total_price": "$56.00"
+    },
+    {
+      "timestamp": "2026-12-03T13:00:12",
+      "item_id": "4561786605",
+      "title": "The Mars Volta - De-Loused In The Comatorium",
+      "total_price": "$63.49"
+    },
+    {
+      "timestamp": "2026-12-03T13:45:11",
+      "item_id": "4319892984",
+      "title": "All Shall Perish - This Is Where It Ends",
+      "total_price": "$155.00"
+    },
+    {
+      "timestamp": "2026-12-03T16:00:13",
+      "item_id": "4562299449",
+      "title": "Every Time I Die - Hot Damn!",
+      "total_price": "$66.50"
+    },
+    {
+      "timestamp": "2026-12-03T16:10:12",
+      "item_id": "4562303901",
+      "title": "Every Time I Die - Ex Lives",
+      "total_price": "$55.50"
+    },
+    {
+      "timestamp": "2026-12-03T16:40:12",
+      "item_id": "4562336235",
+      "title": "Every Time I Die - New Junk Aesthetic",
+      "total_price": "$51.50"
+    },
+    {
+      "timestamp": "2026-12-03T19:30:15",
+      "item_id": "4562480934",
+      "title": "Coheed And Cambria - The Afterman: Descension",
+      "total_price": "$300.00"
+    },
+    {
+      "timestamp": "2026-12-03T20:35:11",
+      "item_id": "4562499498",
+      "title": "Coheed And Cambria - Year Of The Black Rainbow",
+      "total_price": "$281.00"
+    },
+    {
+      "timestamp": "2026-12-03T22:35:11",
+      "item_id": "4562537559",
+      "title": "Silent Planet - The Night God Slept",
+      "total_price": "$71.00"
+    },
+    {
+      "timestamp": "2026-12-04T00:15:11",
+      "item_id": "4563175191",
+      "title": "A Day To Remember - Common Courtesy",
+      "total_price": "$44.98"
+    },
+    {
+      "timestamp": "2026-12-04T15:45:13",
+      "item_id": "4565736780",
+      "title": "Taking Back Sunday - Where You Want To Be",
+      "total_price": "$51.00"
+    },
+    {
+      "timestamp": "2026-12-04T15:45:16",
+      "item_id": "4565736846",
+      "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
+      "total_price": "$225.00"
+    },
+    {
+      "timestamp": "2026-12-04T17:15:11",
+      "item_id": "4565810646",
+      "title": "Glassjaw - Everything You Ever Wanted To Know About Silence",
+      "total_price": "$256.50"
+    },
+    {
+      "timestamp": "2026-12-04T19:35:11",
+      "item_id": "4565917605",
+      "title": "The Mars Volta - De-Loused In The Comatorium",
+      "total_price": "$53.99"
+    },
+    {
+      "timestamp": "2026-12-04T21:40:11",
+      "item_id": "4566817260",
+      "title": "Taylor Swift - Lover",
+      "total_price": "$35.99"
+    },
+    {
+      "timestamp": "2026-12-04T23:55:12",
+      "item_id": "4567672308",
+      "title": "Senses Fail - From The Depths Of Dreams",
+      "total_price": "$333.00"
+    },
+    {
+      "timestamp": "2026-12-05T04:15:11",
+      "item_id": "4569008490",
+      "title": "Kublai Khan (4) - Absolute",
+      "total_price": "$85.00"
+    },
+    {
+      "timestamp": "2026-12-05T07:55:11",
+      "item_id": "4452027934",
+      "title": "A Day To Remember - Common Courtesy",
+      "total_price": "$51.99"
+    },
+    {
+      "timestamp": "2026-12-05T08:10:11",
+      "item_id": "4410498801",
+      "title": "A Day To Remember - Homesick",
+      "total_price": "$79.99"
+    },
+    {
+      "timestamp": "2026-12-05T12:30:11",
+      "item_id": "4571260860",
+      "title": "Greyhaven (2) - Cult America",
+      "total_price": "$95.99"
+    },
+    {
+      "timestamp": "2026-12-05T15:40:15",
+      "item_id": "4571532042",
+      "title": "Taylor Swift - Folklore",
+      "total_price": "$41.98"
+    },
+    {
+      "timestamp": "2026-12-06T13:55:11",
+      "item_id": "4576091031",
+      "title": "Every Time I Die - Hot Damn!",
+      "total_price": "$86.99"
+    },
+    {
+      "timestamp": "2026-12-07T14:05:12",
+      "item_id": "3823295594",
+      "title": "Taking Back Sunday - Where You Want To Be",
+      "total_price": "$50.31"
+    },
+    {
+      "timestamp": "2026-12-07T16:30:11",
+      "item_id": "4582064445",
+      "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
+      "total_price": "$140.00"
+    },
+    {
+      "timestamp": "2026-12-08T11:40:12",
+      "item_id": "4585553049",
+      "title": "Rings Of Saturn - Dingir",
+      "total_price": "$110.00"
+    },
+    {
+      "timestamp": "2026-12-08T13:05:13",
+      "item_id": "4586927178",
       "title": "Taylor Swift - Folklore",
       "total_price": "$28.00"
     },
     {
-      "timestamp": "2026-11-17T16:23:51",
-      "item_id": "4492616447",
+      "timestamp": "2026-12-08T13:10:11",
+      "item_id": "4586939661",
       "title": "Taylor Swift - Lover",
-      "total_price": "$28.00"
+      "total_price": "$31.00"
     },
     {
-      "timestamp": "2026-11-17T21:32:32",
-      "item_id": "4493253353",
+      "timestamp": "2026-12-08T14:05:12",
+      "item_id": "4276919139",
+      "title": "Too Close To Touch - For Keeps",
+      "total_price": "$95.00"
+    },
+    {
+      "timestamp": "2026-12-08T14:15:13",
+      "item_id": "4587421896",
+      "title": "Taylor Swift - Folklore",
+      "total_price": "$36.00"
+    },
+    {
+      "timestamp": "2026-12-08T16:50:11",
+      "item_id": "4587525297",
+      "title": "Boundaries (3) - Yearning: The Unbeautiful After",
+      "total_price": "$40.00"
+    },
+    {
+      "timestamp": "2026-12-08T23:55:11",
+      "item_id": "4587675695",
       "title": "The Mars Volta - De-Loused In The Comatorium",
-      "total_price": "$69.95"
+      "total_price": "$57.50"
     },
     {
-      "timestamp": "2026-11-17T22:52:32",
-      "item_id": "4493801354",
-      "title": "I Prevail - Violent Nature",
-      "total_price": "$37.79"
+      "timestamp": "2026-12-09T16:05:13",
+      "item_id": "4592381198",
+      "title": "The Used - The Used",
+      "total_price": "$149.99"
     },
     {
-      "timestamp": "2026-11-18T00:32:33",
-      "item_id": "4493956016",
-      "title": "Electric Callboy - Tanzneid",
-      "total_price": "$126.49"
+      "timestamp": "2026-12-09T18:55:11",
+      "item_id": "4592473117",
+      "title": "Taylor Swift - Lover",
+      "total_price": "$25.00"
     },
     {
-      "timestamp": "2026-11-18T13:17:34",
-      "item_id": "4495051874",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$44.49"
+      "timestamp": "2026-12-10T03:50:15",
+      "item_id": "4593174166",
+      "title": "Bring Me The Horizon - Sempiternal",
+      "total_price": "$225.00"
     },
     {
-      "timestamp": "2026-11-18T13:17:36",
-      "item_id": "4495051877",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$44.49"
+      "timestamp": "2026-12-10T12:25:14",
+      "item_id": "4596124576",
+      "title": "Emery - The Weak's End",
+      "total_price": "$94.99"
     },
     {
-      "timestamp": "2026-11-18T13:27:31",
-      "item_id": "4495154156",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-18T13:27:33",
-      "item_id": "4495154159",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
-    },
-    {
-      "timestamp": "2026-11-18T13:27:35",
-      "item_id": "4495223054",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-18T13:28:50",
-      "item_id": "4495223057",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-18T13:28:52",
-      "item_id": "4495223060",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
-    },
-    {
-      "timestamp": "2026-11-18T13:32:31",
-      "item_id": "4495253831",
-      "title": "Coheed And Cambria - The Afterman: Ascension",
-      "total_price": "$187.50"
-    },
-    {
-      "timestamp": "2026-11-18T14:42:32",
-      "item_id": "4438624059",
-      "title": "The Plot In You",
-      "total_price": "$84.99"
-    },
-    {
-      "timestamp": "2026-11-18T18:48:50",
-      "item_id": "4496060084",
-      "title": "Currents (3) - The Way It Ends",
-      "total_price": "$52.00"
-    },
-    {
-      "timestamp": "2026-11-18T18:52:32",
-      "item_id": "4496061725",
-      "title": "Coheed And Cambria - Vaxis \u2013 Act I: The Unheavenly Creatures",
-      "total_price": "$120.00"
-    },
-    {
-      "timestamp": "2026-11-19T00:37:32",
-      "item_id": "4496205149",
-      "title": "Underoath - The Changing Of Times",
-      "total_price": "$171.00"
-    },
-    {
-      "timestamp": "2026-11-19T12:57:33",
-      "item_id": "4412908854",
+      "timestamp": "2026-12-10T13:50:11",
+      "item_id": "4596715555",
       "title": "Bone Thugs-N-Harmony - E. 1999 Eternal",
-      "total_price": "$156.00"
+      "total_price": "$158.99"
     },
     {
-      "timestamp": "2026-11-19T13:32:32",
-      "item_id": "4498454573",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$44.49"
+      "timestamp": "2026-12-10T13:55:12",
+      "item_id": "4596732760",
+      "title": "Thursday - A City By The Light Divided",
+      "total_price": "$325.00"
     },
     {
-      "timestamp": "2026-11-19T13:32:34",
-      "item_id": "4498454576",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$44.49"
+      "timestamp": "2026-12-10T22:55:13",
+      "item_id": "4597226974",
+      "title": "The Used - The Used",
+      "total_price": "$72.00"
     },
     {
-      "timestamp": "2026-11-19T13:37:32",
-      "item_id": "4498554815",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
+      "timestamp": "2026-12-11T07:40:11",
+      "item_id": "4599173815",
+      "title": "Silent Planet - When The End Began",
+      "total_price": "$63.00"
     },
     {
-      "timestamp": "2026-11-19T13:37:34",
-      "item_id": "4498554818",
-      "title": "Dayseeker - Creature In The Black Night",
-      "total_price": "$38.61"
+      "timestamp": "2026-12-11T09:10:12",
+      "item_id": "4599212407",
+      "title": "A Day To Remember - You're Welcome",
+      "total_price": "$39.48"
     },
     {
-      "timestamp": "2026-11-19T13:38:50",
-      "item_id": "4498617392",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
+      "timestamp": "2026-12-11T13:20:12",
+      "item_id": "4600790203",
+      "title": "Bring Me The Horizon - There Is A Hell Believe Me I've Seen It. There Is A Heaven Let's Keep It A Secret.",
+      "total_price": "$135.95"
     },
     {
-      "timestamp": "2026-11-19T13:38:52",
-      "item_id": "4498617395",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
+      "timestamp": "2026-12-11T14:00:11",
+      "item_id": "4600995523",
+      "title": "Silent Planet - When The End Began",
+      "total_price": "$90.00"
     },
     {
-      "timestamp": "2026-11-19T13:38:54",
-      "item_id": "4498617398",
-      "title": "Dayseeker - Dark Sun",
-      "total_price": "$38.49"
+      "timestamp": "2026-12-11T14:00:14",
+      "item_id": "4601002834",
+      "title": "Silent Planet - Iridescent",
+      "total_price": "$105.00"
+    },
+    {
+      "timestamp": "2026-12-11T17:40:12",
+      "item_id": "4601375665",
+      "title": "Killswitch Engage - The End Of Heartache",
+      "total_price": "$110.50"
+    },
+    {
+      "timestamp": "2026-12-11T17:45:12",
+      "item_id": "4601376382",
+      "title": "Senses Fail - Let It Enfold You",
+      "total_price": "$45.50"
+    },
+    {
+      "timestamp": "2026-12-11T18:10:11",
+      "item_id": "833356610",
+      "title": "Animals As Leaders - The Madness Of Many",
+      "total_price": "$101.00"
+    },
+    {
+      "timestamp": "2026-12-11T18:10:15",
+      "item_id": "4380293805",
+      "title": "156/Silence - Narrative",
+      "total_price": "$86.00"
+    },
+    {
+      "timestamp": "2026-12-11T18:25:11",
+      "item_id": "4601395699",
+      "title": "Taking Back Sunday - Louder Now",
+      "total_price": "$41.00"
+    },
+    {
+      "timestamp": "2026-12-11T19:05:12",
+      "item_id": "4601410357",
+      "title": "Emery - The Weak's End",
+      "total_price": "$125.00"
+    },
+    {
+      "timestamp": "2026-12-11T20:00:12",
+      "item_id": "4601430856",
+      "title": "Fit For A King - The Hell We Create",
+      "total_price": "$55.00"
+    },
+    {
+      "timestamp": "2026-12-12T00:05:13",
+      "item_id": "4601499535",
+      "title": "Glassjaw - Everything You Ever Wanted To Know About Silence",
+      "total_price": "$127.00"
+    },
+    {
+      "timestamp": "2026-12-12T00:30:12",
+      "item_id": "4601503708",
+      "title": "Glassjaw - Everything You Ever Wanted To Know About Silence",
+      "total_price": "$87.00"
+    },
+    {
+      "timestamp": "2026-12-12T03:25:11",
+      "item_id": "4602334165",
+      "title": "Aviana - Void",
+      "total_price": "$42.94"
+    },
+    {
+      "timestamp": "2026-12-12T09:05:13",
+      "item_id": "4603302859",
+      "title": "Aviana - Void",
+      "total_price": "$42.96"
+    },
+    {
+      "timestamp": "2026-12-12T13:35:11",
+      "item_id": "4605002734",
+      "title": "Emery - The Weak's End",
+      "total_price": "$70.00"
+    },
+    {
+      "timestamp": "2026-12-12T13:40:11",
+      "item_id": "4605035521",
+      "title": "Unearth - The March",
+      "total_price": "$50.00"
+    },
+    {
+      "timestamp": "2026-12-12T15:35:19",
+      "item_id": "4605234952",
+      "title": "A Day To Remember - You're Welcome",
+      "total_price": "$33.99"
+    },
+    {
+      "timestamp": "2026-12-12T15:35:24",
+      "item_id": "4605235468",
+      "title": "Beartooth - Below",
+      "total_price": "$28.99"
+    },
+    {
+      "timestamp": "2026-12-12T21:55:11",
+      "item_id": "4605496210",
+      "title": "Every Time I Die - Ex Lives",
+      "total_price": "$79.00"
+    },
+    {
+      "timestamp": "2026-12-13T01:05:11",
+      "item_id": "4605548089",
+      "title": "Taylor Swift - Folklore",
+      "total_price": "$58.98"
+    },
+    {
+      "timestamp": "2026-12-13T10:05:11",
+      "item_id": "4607372188",
+      "title": "Coheed And Cambria - The Afterman: Ascension",
+      "total_price": "$278.99"
+    },
+    {
+      "timestamp": "2026-12-13T10:10:11",
+      "item_id": "4607373535",
+      "title": "Currents (3) - The Death We Seek",
+      "total_price": "$131.00"
+    },
+    {
+      "timestamp": "2026-12-13T11:05:12",
+      "item_id": "4607397508",
+      "title": "Taylor Swift - Folklore",
+      "total_price": "$46.75"
+    },
+    {
+      "timestamp": "2026-12-13T15:30:14",
+      "item_id": "4609310437",
+      "title": "Currents (3) - The Death We Seek",
+      "total_price": "$81.50"
     }
   ]
 }
